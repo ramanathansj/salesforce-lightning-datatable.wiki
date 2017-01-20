@@ -37,7 +37,7 @@ Note - recordId will be dynamically populated by the datatable component based o
 
 **Visualforce**
 
-Since its a lightning component, you can include it in Visualforce pages as well, refer github url for example
+Since its a lightning component, you can include it in Visualforce pages as well, refer github example
 
 **Lighting Community**
 
