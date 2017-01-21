@@ -45,10 +45,10 @@ You can use daatatble component in your lightning communities if you have uses c
 
 **Limitations**
 
-* The initial release does not any transform/aggregate functions
+* The initial release does not support any transform/aggregate functions
 * Sub-queries are supported in where clause only (predicate filtering).
 * Edit functionality support only base object fields not any relationship field in current release.
-* Multi-pick list edit not supported
+* Multi-pick list not supported
 
 To get started in your org, install the unmanaged package below or get the code from github
 https://login.salesforce.com/packaging/installPackage.apexp?p0=04t0B000000kfOu
